@@ -1,0 +1,17 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: bda98610-f01b-4fa8-a721-19dcd1d8e63c
+  title: Berkeley PD Final Project
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/UCB-stat159-f26/final-project-2-team-31
+  toc:
+    - file: scripts/01_Stop_Data_Analysis_Real.ipynb
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+site: 
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
