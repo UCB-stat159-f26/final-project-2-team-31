@@ -23,6 +23,13 @@ data_2011_2026 = data %>%
   filter(Year >= 2011) %>%
   filter(!is.na(Year))
 
+select(data_2011_2026, Involved.Objects)
+
+#extracting all the objects involved
+collision_objects = str_extract_all(data_2011_2026$Involved.Objects, pattern = "(?<=[:digit:]\\s)[:alpha:]+(\\s?)[:alpha:]*")
+
+unique(unlist(collision_objects))
+
 #2023 is when the data actually starts showing up
 #total injuries per year over time, reason for omitting the rest of the data
 
