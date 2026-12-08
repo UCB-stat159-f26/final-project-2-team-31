@@ -1,0 +1,20 @@
+Colin's AI Documentation:
+
+Prompt #1: How do I sufficiently run a chi-square test with two variables and create a proportion table?
+
+Output #1: 
+
+tab <- table(newdf$FromBerkeley, newdf$VehicleOffense)
+
+chi <- chisq.test(tab)
+chi 
+
+prop.table(tab, margin = 1)
+
+---------------------
+
+Prompt #2: Similar to using the Python command in a Makefile command, how can I ensure that my .ipynb notebooks run to create my outputs? 
+
+Output #2: 
+
+jupyter nbconvert --to notebook --execute --output-dir=/tmp
