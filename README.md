@@ -19,11 +19,28 @@ All of the work inside of these notebooks is able to be reproduced through the p
 (6)_____
 
 -----------------------------
+# Setup
+
+Link to Website: https://ucb-stat159-f26.github.io/final-project-2-team-31/ 
+
+
+(1) **Cone this Repository**
+
+-> run 'git clone https://github.com/UCB-stat159-f26/final-project-2-team-31.git' in bash
+
+(2) **Build the Environment**
+
+-> Using 'make env' in bash OR 'conda env create -f environment.yml'
+
+-> Activate the environment using 
+
+-----------------------------
 # Data Sources 
 
 **Overview:** All data sources are found on [Berkeley PD's Open Data portal] (https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search). For this project, three key data files are utilized to conduct analysis. 
 
 (1) Berkeley PD Stop Data (2024 - Current)
+
 -> Description: Contains information about stops by Berkeley Police officers including the nature of stops, the outcome of stops, and characteristics about the individuals stopped. The time frame of this data set includes the beginning of 2024 up until the current day. This data set is used to help answer questions 1, 2, and _____ . 
 
 (2) _____
@@ -36,11 +53,13 @@ All of the work inside of these notebooks is able to be reproduced through the p
 
 ```
 final-project-2-team-31/
-└── scripts/
-	├── 01_Stop_Data_Analysis_Real.ipynb
-	├── _____________
-	├── _____________
-	├── _____________
+└── _build/
+└── data/
+	├── 01_Stop_Data.csv
+	├── 02_Collision_Data.csv
+	├── 03_Use_of_Force.csv
+└── data/
+	├── mainnarrative.md
 └── outputs/
 	├── 01_Berkeley_Violations.png
 	├── 02_NonBerkeley_Violations.png
@@ -52,13 +71,14 @@ final-project-2-team-31/
 	├── _____________
 	├── _____________
 	├── _____________
-└── data/
-	├── 01_Stop_Data.csv
-	├── 02_Collision_Data.csv
-	├── 03_Use_of_Force.csv
-└── _build/
-├── README.md
-├── myst.yml
-├── Makefile
+└── scripts/
+	├── 01_Stop_Data_Analysis_Real.ipynb
+	├── _____________
+	├── _____________
+	├── _____________
+├── environment.yml
 ├── instructions.md
+├── Makefile
+├── myst.yml
+├── README.md
 ```
