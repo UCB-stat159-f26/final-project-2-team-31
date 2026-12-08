@@ -5,9 +5,11 @@ STOPOUTPUTS = outputs/01_Berkeley_Violations.png \
 
 TRAFFICOUTPUTS = outputs/05_Traffic_Violation_Comparison.png
 
+COLLISIONINJURYOUTPUTS = outputs/06_Collision_Injury_Across_Time.png \ outputs/07_Collision_Injury_and_Objects.png
+
 .PHONY : all clean
 
-all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
+all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS) $(COLLISIONINJURYOUTPUTS)
 
 $(STOPOUTPUTS) &: scripts/01_Stop_Data_Analysis_Real.ipynb data/01_Stop_Data.csv
 	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/01_Stop_Data_Analysis_Real.ipynb
@@ -18,6 +20,8 @@ $(TRAFFICOUTPUTS) : scripts/traffic_violation_analysis.ipynb \
                     data/02_Collision_Data.csv
 	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_violation_analysis.ipynb
 
+$(COLLISIONINJURYOUTPUTS) &: scripts/02_Collision_Data_injury.ipynb data/02_Collision_Data.csv scripts/monthly_injury_by_year.R
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/02_Collision_Data_injury.ipynb
 
 clean :
-	rm -f $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
+	rm -f $(STOPOUTPUTS) $(TRAFFICOUTPUTS) $(COLLISIONINJURYOUTPUTS)
