@@ -10,6 +10,10 @@ This project analyzes key questions in Berkeley PD's publicly available data set
 
 All of the work inside of these notebooks is able to be reproduced through the packages and dependencies in the environment.yml file in the main repository. 
 
+**Motivation:**
+
+The motivation for this is to dissect key components of Berkeley PD's open data sets. Primarily, our questions attempt to explore the nature of the outcomes of stops, collisions, and use of force based on other variables. Through using this analysis, our team hopes that users can better understand the demographics of individuals involved in Berkeley PD response events and the outcomes of said events. Ultimately, this data analysis increases transparency surrounding the engagement that Berkeley PD has with the Berkeley community. 
+
 **Questions:** 
 (1) How do stop outcomes compare for individuals who are from Berkeley against those who are not?
 (2) How can we use certain variables in Berkeley PD's stop data to estimate how long a stop will take? 
@@ -25,12 +29,50 @@ All of the work inside of these notebooks is able to be reproduced through the p
 **Overview:** All data sources are found on [Berkeley PD's Open Data portal] (https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search). For this project, three key data files are utilized to conduct analysis. 
 
 (1) Berkeley PD Stop Data (2024 - Current)
--> Description: Contains information about stops by Berkeley Police officers including the nature of stops, the outcome of stops, and characteristics about the individuals stopped. The time frame of this data set includes the beginning of 2024 up until the current day. This data set is used to help answer questions 1, 2, and 3 . 
+-> Description: Contains information about stops by Berkeley Police officers including the nature of stops, the outcome of stops, and characteristics about the individuals stopped. The time frame of this data set includes the beginning of 2024 up until the current day. This data set is used to help answer questions 1, 2, and 3. 
 
 (2) Berkeley PD Collision Data (2011 - Current)
 -> Description: Contains information about traffic collisions, including the year of the collision and primary contributing factors. This data set is used to answer question 3 by comparing the primary contributing factors of traffic collisions with traffic violations observed during police stops in 2025. Additionally, this data set contains information on types of collision injuries, when they occurred, and objects involved. This information is used to answer questions 4 and 5.
 
 (3) _____
+
+-----------------------------
+# Setup
+
+(1) **Clone the repository**
+
+-> Use the following command in Bash to clone the repository:
+
+```{bash}
+git clone https://github.com/UCB-stat159-f26/final-project-2-team-31.git
+```
+
+(2) **Create and Activate the Environment**
+
+-> Use the following commands in Bash to create and activate the environment with the required packages:
+
+```{bash}
+make env
+source activate team 31
+```
+
+(3) **Employ the R Kernel**
+
+-> Use the following commands in Bash to ensure that the proper kernel is running in the respective ipynb notebooks: 
+
+```{bash}
+Rscript -e 'IRkernel::installspec(name = "team31", displayname = "R - Team 31")'
+```
+-----------------------------
+# Conducting Analysis 
+
+The analysis for this project is contained inside of scripts under the relevant .ipynb notebooks. A user can either choose to run all of the cells in each of these notebooks manually, or run:
+
+```{bash}
+make all 
+```
+
+to produce the relevant outputs inside of the output folder.
 
 -----------------------------
 # Package Structure 

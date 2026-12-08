@@ -70,3 +70,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# MyST build outputs
+_build
