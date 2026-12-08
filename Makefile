@@ -5,7 +5,7 @@ STOPOUTPUTS = outputs/01_Berkeley_Violations.png \
 
 TRAFFICOUTPUTS = outputs/05_Traffic_Violation_Comparison.png
 
-.PHONY : all clean
+.PHONY : all clean env
 
 all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
 
@@ -18,6 +18,8 @@ $(TRAFFICOUTPUTS) : scripts/traffic_violation_analysis.ipynb \
                     data/02_Collision_Data.csv
 	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_violation_analysis.ipynb
 
+env:
+	conda env create -f environment.yml || conda env update -f environment.yml
 
 clean :
 	rm -f $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
