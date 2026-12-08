@@ -3,16 +3,21 @@ STOPOUTPUTS = outputs/01_Berkeley_Violations.png \
           outputs/03_Berkeley_Stop_Outcome.png \
           outputs/04_NonBerkeley_Stop_Outcome.png
 
-.PHONY : all clean env
+TRAFFICOUTPUTS = outputs/05_Traffic_Violation_Comparison.png
 
-all : $(STOPOUTPUTS)
+.PHONY : all clean
 
-env:
-	conda env create -f environment.yml || conda env update -f environment.yml
+all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
 
 $(STOPOUTPUTS) &: scripts/01_Stop_Data_Analysis_Real.ipynb data/01_Stop_Data.csv
 	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/01_Stop_Data_Analysis_Real.ipynb
 
-clean :
-	rm -f $(STOPOUTPUTS)
+$(TRAFFICOUTPUTS) : scripts/traffic_violation_analysis.ipynb \
+                    scripts/traffic_violation_functions.r \
+                    data/01_Stop_Data.csv \
+                    data/02_Collision_Data.csv
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_violation_analysis.ipynb
 
+
+clean :
+	rm -f $(STOPOUTPUTS) $(TRAFFICOUTPUTS)
