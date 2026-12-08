@@ -8,10 +8,22 @@ project:
   # authors: []
   github: https://github.com/UCB-stat159-f26/final-project-2-team-31
   toc:
+    - file: main/mainnarrative.md
+      title: Main Narrative
     - file: scripts/01_Stop_Data_Analysis_Real.ipynb
+      title: Stop Data Analysis
+    - file: main/introduction.md
+      title: Contribution Statement
   # To autogenerate a Table of Contents, run "myst init --write-toc"
-site: 
+site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  nav:
+    - title: Main Narrative
+      url: /
+    - title: Stop Data Analysis
+      url: /stop-data-analysis-real
+    - title: Contribution Statement
+      url: /contribution-statement
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
