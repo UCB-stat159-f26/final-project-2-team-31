@@ -77,7 +77,8 @@ A simple frequency plot of the top 10 most common violation types for those from
 This is likely attributed to the fact that Berkeley residents are much more likely to not be transporting themselves with a vehicle as opposed to those not from Berkeley. As for the violations related to drug use, this result may be a little bit more surprising. It would also seem logical for those traveling through Berkeley to be cited for drug use or possession charges if they or their vehicle is searched. However, the data implies that this stop result is less common for this subgroup of those stopped.
 
 ![Berkeley Violations](../outputs/01_Berkeley_Violations.png)
-![Non-Berkeley Violations](./outputs/02_NonBerkeley_Violations.png)
+
+![Non-Berkeley Violations](../outputs/02_NonBerkeley_Violations.png)
 
 (2) **Stop Outcomes**
 
@@ -86,6 +87,7 @@ From analysis conducted on stop outcomes, particularly focusing on arrests, the 
 These differences are stark. The previous findings show that most violations committed by non-Berkeley residents are vehicle violations. Although most vehicle violations can result in an arrest, it seems that those who are stopped by Berkeley PD who are non-Berkeley residents are not receiving these types of violations. This is seemingly true of the most common type of violations for non-Berkeley residents in the previous analysis component. Nonetheless, those from Berkeley are more likely to be arrested during a stop, which coincides with a higher rate of violations for drug-related use or possession as shown in the first analysis component. 
 
 ![Berkeley Outcomes](../outputs/03_Berkeley_Stop_Outcome.png)
+
 ![Non-Berkeley Outcomes](../outputs/04_NonBerkeley_Stop_Outcome.png)
 
 (3) **Stop Duration** 
