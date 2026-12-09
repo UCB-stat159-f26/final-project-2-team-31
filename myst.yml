@@ -13,7 +13,7 @@ project:
     - file: scripts/01_Stop_Data_Analysis_Real.ipynb
       title: Stop Data Analysis
     - file: scripts/02_Collision_Data_injury.ipynb
-      title: "Collision Data Analysis: Injuries"
+      title: Collision Data Analysis - Injuries
     - file: main/introduction.md
       title: Contribution Statement
 	 
@@ -25,8 +25,10 @@ site:
       url: /
     - title: Stop Data Analysis
       url: /stop-data-analysis-real
+    - title: Collision Data Analysis - Injuries
+      url: /collision-data-injury
     - title: Contribution Statement
-      url: /contribution-statement
+      url: /introduction
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
