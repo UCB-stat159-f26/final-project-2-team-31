@@ -18,7 +18,7 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 (1) How do stop outcomes compare for individuals who are from Berkeley against those who are not?
 (2) How can we use certain variables in Berkeley PD's stop data to estimate how long a stop will take? 
 (3) How do traffic violations observed during police stops compare with the primary contributing factors of traffic collisions in the 2025 data?
-(4) How do the amount of collision injuries compare by month between the years 2023 and 2026?
+(4) How do the number of collision injuries compare by month between the years 2023 and 2026?
 (5) What are the observable differences between the type of injury and type of object involved in collisions from 2023 to 2026?
 (6)_____
 (7)_____
@@ -72,7 +72,12 @@ The analysis for this project is contained inside of scripts under the relevant 
 make all 
 ```
 
-to produce the relevant outputs inside of the output folder.
+This make command produces all of the relevant outputs inside of the 'output' folder.
+
+-----------------------------
+# License
+
+This project uses a 3-Clause BSD License. As reflected in other open and reproducible data science projects found on GitHub or other open repository sites, our team hopes to promote transparent and usable code for those viewing the project. As per the specifications in the 'LICENSE' file, we do ask that anyone reusing and publishing our code do give credit through using our listed names. 
 
 -----------------------------
 # Package Structure 
@@ -108,3 +113,7 @@ final-project-2-team-31/
 ├── Makefile
 ├── instructions.md
 ```
+
+**Inputs**
+(1) All three csv files in the 'data' folder are used for the 'scripts' folder
+(2) traffic_violation_functions.r, monthly_injury_by_year.r, and 
