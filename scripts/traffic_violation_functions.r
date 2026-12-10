@@ -1,4 +1,12 @@
-# Extract all VC codes from a Stop Data citation field
+# Extract all VC codes from a text field.
+# Parameter:
+#   x: A single character string containing vehicle codes.
+# Returns:
+#   A character vector of extracted VC codes.
+#   Returns an empty character vector if no codes are found.
+# Example:
+#   extract_vc_codes("VC 22350 and VC 22450")
+#   Returns: c("VC 22350", "VC 22450")
 extract_vc_codes <- function(x) {
   if (is.na(x) || x == "") {
     return(character(0))
@@ -14,7 +22,16 @@ extract_vc_codes <- function(x) {
 }
 
 
-# Categorize traffic violations from Stop Data
+# Categorize traffic violations into five predefined categories.
+# Parameter:
+#   code: A single extracted VC code as a character string.
+# Returns:
+#   A character string representing the assigned category.
+#   Returns NA_character_ if the code is missing or unclassified.
+# Example:
+#   categorize_stop_violation("VC 22350")
+#   Returns: "Speed"
+
 categorize_stop_violation <- function(code) {
   
   if (is.na(code) || code == "") {
@@ -66,7 +83,16 @@ categorize_stop_violation <- function(code) {
 }
 
 
-# Categorize primary contributing factors from Collision Data
+# Categorize primary contributing factors from Collision Data.
+# Parameter:
+#   x: A single character string describing a collision factor.
+# Returns:
+#   The first recognized category based on extracted VC codes
+#   or matching descriptive keywords.
+#   Returns NA_character_ if no category can be assigned.
+# Example:
+#   categorize_collision_factor("Unsafe Speed")
+#   Returns: "Speed"
 categorize_collision_factor <- function(x) {
   
   if (is.na(x) || x == "") {
@@ -116,3 +142,4 @@ categorize_collision_factor <- function(x) {
   
   return(NA_character_)
 }
+
