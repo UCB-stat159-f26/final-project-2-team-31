@@ -98,19 +98,93 @@ This finding is also compelling. It assumes that those from Berkeley are likely 
 
 ----------------- 
 
-# Introduction - [My Section]
+# Introduction - Traffic Violation and Collision Analysis
+
+## Research Question
+
+How do traffic violations observed during police stops compare with the primary contributing factors of traffic collisions in the 2025 data?
+
 ## Data Overview
+
+This analysis uses two datasets: the Berkeley PD Stop Data and Collision Data. Both datasets were filtered to include only records from 2025. The Stop Data was further filtered to include only vehicular stops.
+
+Since the two datasets use different formats to describe traffic violations and collision factors, vehicle codes were extracted and classified into five common categories:
+
+(1) Speed
+
+(2) Traffic Sign / Signal
+
+(3) Failure to Yield
+
+(4) Turning / Lane / Movement
+
+(5) DUI / Impaired Driving
+
+These categories allow for a consistent comparison between traffic violations recorded during police stops and the primary contributing factors of traffic collisions.
+
 ## Data Assumptions
+
+The main assumption is that traffic violations and primary collision factors can be meaningfully compared using the same five categories.
+
+Records and vehicle codes that could not be assigned to these categories were excluded when calculating percentages. A total of 774 classified vehicle codes from the Stop Data and 724 classified collision records from the Collision Data were included in the final comparison.
+
+One important limitation is that the two datasets do not contain a common identifier that allows individual stops to be linked to individual collisions. Therefore, this analysis compares the overall distributions rather than establishing a causal relationship between traffic violations and collisions.
+
 
 
 # Motivation for Research Question 
 
+The primary motivation for this research question was to investigate whether the types of traffic violations commonly cited during police stops are similar to the factors commonly associated with traffic collisions.
+
+I wanted to understand whether violations that receive frequent police enforcement also represent a large proportion of the primary contributing factors of collisions. Comparing these distributions may help identify differences between recorded traffic enforcement activity and traffic safety outcomes.
 
 # Core Methods/Computations/Graphic Types 
+
+Three custom R functions were developed to extract vehicle codes, classify traffic violations, and classify primary collision factors.
+
+The frequency of each category was calculated separately for the two datasets. Since the datasets contain different numbers of observations, the frequencies were converted into percentages to allow for a more meaningful comparison.
+
+A grouped bar chart was created to visualize the percentage distributions across the five categories.
+
 ## Packages Used
+
+The following package was used for visualization:
+
+(1) ggplot2
+
+Base R functions were used for data cleaning, filtering, classification, and percentage calculations.
+
 
 
 # Summary of Findings 
+
+The analysis reveals several notable differences between traffic violations recorded during police stops and the primary contributing factors of traffic collisions.
+
+![Traffic Violation Comparison](../outputs/05_Traffic_Violation_Comparison.png)
+
+(1) **Traffic Sign / Signal**
+
+Traffic sign and signal violations account for approximately 62.8% of classified vehicle codes in the Stop Data but only 9.9% of classified collision records. This represents the largest difference between the two datasets.
+
+(2) Speed
+
+Speed-related violations account for approximately 2.7% of classified vehicle codes in the Stop Data, compared with 21.5% of classified collision records.
+
+(3) Failure to Yield
+
+Failure to yield accounts for approximately 8.7% of classified vehicle codes in the Stop Data and 25.6% of classified collision records.
+
+(4) Turning / Lane / Movement
+
+Turning, lane, and movement-related violations account for approximately 25.6% of classified vehicle codes in the Stop Data and 29.7% of classified collision records. This category shows the smallest difference between the two datasets.
+
+(5) DUI / Impaired Driving
+
+DUI and impaired driving account for approximately 0.3% of classified vehicle codes in the Stop Data but 13.3% of classified collision records.
+
+Overall, the distributions of traffic violations recorded during police stops differ considerably from the distributions of primary collision factors. Traffic sign and signal violations dominate the Stop Data, while turning and movement-related violations, failure to yield, and speed account for larger proportions of collision factors.
+
+However, these findings should be interpreted with caution because approximately 56.2% of extracted vehicle codes and 7.7% of collision records could not be classified into the five selected categories. The results describe differences between the classified observations and do not establish whether police enforcement directly affects collision frequency.
 
 ----------------- 
 
