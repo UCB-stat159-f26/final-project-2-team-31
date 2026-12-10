@@ -26,13 +26,13 @@ site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   nav:
     - title: Project Overview
-      url: /firstpage
-    - title: Main Narrative
       url: /
+    - title: Main Narrative
+      url: /mainnarrative
     - title: Stop Data Analysis
-      url: /stop-data-analysis-real
+      url: /01-stop-data-analysis-real
     - title: Collision Data Analysis - Injuries
-      url: /collision-data-injury
+      url: /02-collision-data-injury
     - title: Traffic Violation Analysis 
       url: /traffic-violation-analysis 
     - title: Contribution Statement
