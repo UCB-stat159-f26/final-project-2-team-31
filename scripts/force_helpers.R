@@ -7,6 +7,11 @@ one_value <- function(x) {
   if (length(observed) == 1L) observed else x[NA_integer_]
 }
 
+# Input columns (read.csv names): Incident.Number and Subject_Incident.Number are IDs;
+# Use.of.Force.Level and Race are character; Subject.Age is numeric.
+# Rows missing a subject ID are excluded. Output columns: peak (integer), race
+# (character), age (numeric), and single (logical, true for one known subject
+# and no missing subject IDs). Conflicting ages or races yield NA.
 # Collapse a BPD raw data frame to one row per identified subject within incident.
 # Peak is the highest linked numbered level. Single requires all subject IDs known.
 subject_records <- function(d) {
@@ -26,6 +31,8 @@ subject_records <- function(d) {
   }))
 }
 
+# Input: a matrix or table of nonnegative counts. Output: a numeric scalar,
+# or NA when fewer than two nonempty categories remain on either axis.
 # Return descriptive Cramer's V for a two-dimensional contingency table.
 cramers_v <- function(counts) {
   counts <- counts[rowSums(counts) > 0, colSums(counts) > 0, drop = FALSE]
