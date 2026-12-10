@@ -34,7 +34,8 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 (2) Berkeley PD Collision Data (2011 - Current)
 -> Description: Contains information about traffic collisions, including the year of the collision and primary contributing factors. This data set is used to answer question 3 by comparing the primary contributing factors of traffic collisions with traffic violations observed during police stops in 2025. Additionally, this data set contains information on types of collision injuries, when they occurred, and objects involved. This information is used to answer questions 4 and 5.
 
-(3) _____
+(3) Berkeley PD Use of Force Data (2021 - Current) 
+-> Description: Contains information about the characteristics of incidents where use of force was used on individuals in Berkeley, including the reason for such action and the type of force used. This data set is used to answer questions 6 and 7. 
 
 -----------------------------
 # Setup
@@ -127,5 +128,11 @@ final-project-2-team-31/
 ```
 
 **Inputs**
-(1) All three csv files in the 'data' folder are used for the 'scripts' folder
-(2) traffic_violation_functions.r, monthly_injury_by_year.r, and 
+(1) All three csv files in the `data` folder are used for the `scripts` folder
+(2) traffic_violation_functions.r, monthly_injury_by_year.r, stop_residency_functions.r, and _____ are all inputs to respective analysis in the `scripts` folder 
+(3) The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
+(4) Output images in `outputs` are used for the `mainnarrative.ipynb`
+
+**Outputs**
+(1) All output images from results in the `scripts` notebooks are found in `outputs`
+(2) The analysis in `mainnarrative.ipynb` is the output of all notebooks and images in `scripts` and `outputs` 
