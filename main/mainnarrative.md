@@ -98,19 +98,72 @@ This finding is also compelling. It assumes that those from Berkeley are likely 
 
 ----------------- 
 
-# Introduction - [My Section]
+# Introduction - Collision Injury Analysis
+
+## Research Questions
+
+**How do the amount of collision injuries compare by month between the years 2023 and 2026?**
+
+**What are the observable proportional differences between the type of injury and type of object involved in collisions from 2023 to 2026?**
+
 ## Data Overview
-## Data Assumptions
+
+As outlined in the script 02_Collision_Data_injury.ipynb, the data set provided by the Berkeley Police Department does not include information on the type and amount of injuries between 2011-2022. Therefore, all analyses will only include data from 2023-2026 at the time that I downloaded the data, which was on December 1, 2026 (though I believe November 2026 had yet to be updated). 
+
+Here are the columns used directly from the BPD Collision data, which can be found in data/02_Collision_Data.csv
+
+(1)
+Name:`Involved.Objects` 
+Description: contains a number and name of an object or person involved in the collision (for example, "2 Car" means a collision of two cars, or "1 Car, 1 Pedestrian" means a collision between a car and a person)
+Type: character
+
+(2)
+Name: `Suspected.Serious.Injury` 
+Description: contains an integer greater than or equal to 0. Any number greater than 0 for a column indicates a collision contained one or more serious injuries (can include severe laceration, broken bones, burns, and more).
+Type: integer
+
+(3)
+Name: `Suspected.Minor.Injury`, 
+Description: contains an integer greater than or equal to 0. Any number greater than 0 for a column indicates a collision contained one or more minor injuries (can include abrasions, bruises, minor lacerations, and more).
+Type: integer
+
+(4)
+Name: `Suspected.Possible.Injury` 
+Description: contain an integer greater than or equal to 0. Any number greater than 0 for a column indicates a collision contained one or more possible injuries (can include momentary loss of consciousness, claim of injury, limping, and more).
+Type: integer
 
 
-# Motivation for Research Question 
+# Motivation for Research Questions
+
+I was interested in what months resulted in the most collision injuries to see if there were any common occurrences every year. I presumed that during times of the year, driving becomes more reckless than other times. In addition to this, I was interested in the types of objects involved in collisions and how this affected what type of injury occurred. The types of objects in each collision were well documented, and I knew that I could find a way to synthesize how they all interacted with one another. I was looking for interesting and unexpected results (i.e. were there more serious injuries for vehicles and parked vehicles, even though it may be more likely for there to be more for vehicles and pedestrians?).
 
 
 # Core Methods/Computations/Graphic Types 
 ## Packages Used
+- lubridate - for manipulating date-time variables
+- ggplot2 - for data visualization 
+- tidyverse (specifically the dplyr and stringr embedded packages) - for data cleaning and string manipulation
+- patchwork - for organizing display
 
+## Discretionary Choices for Analysis
+**PART 1: Collision Injuries Over Time**
+One important distinction is that when calculating the total number of injuries per month per year in the script monthly_injury_by_year.R, I used the sum of all columns (Suspected.Serious.Injury, Suspected.Possible.Injury, Suspected.Minor.Injury). This means that I was counting the number of injuries in total that happened per collision, NOT whether a collision resulted in injury.
+
+I created a function for conducting my analysis called `monthly_injury_by_year()` instead of writing the code in the script. It can be used on the years 2011 to 2026, though as stated previously, only 2023 to 2026 data is available. The function was created to avoid repeating code and to make the script look cleaner.
+
+**PART 2: Collision Objects & Injuries**
+In contrast to PART 1, when calculating the proportion of type of injuries for the collision categories (i.e. "Vehicle & Bikes"), I counted the number of times that an injury was greater than 0. Every row in a type of injury column (i.e. Suspected.Serious.Injury) was given a "1" if it was greater than 0 and a "0" if it was equal to 0. I chose this method so that injury proportions could be compared across injury type (one row for one row, instead of one row value for one row value). This calculates whether a collision resulted in injury, NOT the number of collision injuries per each type of injury. 
+
+When creating the incident categories, I excluded all other irrelevant object types except for "Other." For example, for the incident category "Vehicle & Bikes," one value of `Involved.Objects` column could be: 1 Car, 1 Bicycle, 1 Other. I chose to keep this object type in because of its ambiguous nature, and since its exclusion and inclusion did not seem to hold value when "Other" was not defined.
 
 # Summary of Findings 
+**PART 1: Collision Injuries Over Time**
+![](../outputs/06_Collision_Injury_Across_Time.png)
+For 2023-2025, months later in the year had the highest number of collision injuries in Berkeley. These months were November, October, and September respectively. For 2026, the highest record of collision injuries are in April so far. Based on the trends of the previous years, it is likely that there could be a high number of injuries sustained from collisions in November and/or December. 
+
+**PART 2: Collision Objects & Injuries**
+![](../outputs/07_Collision_Injury_and_Objects.png)
+This bar chart shows the minor, possible, serious, and absent injuries that resulted from the collision incident categories defined above. The white percentages within in each bar show how much each type of injury makes up the total resulted injuries for a category. The black percentages above each bar show the percentage of collisions resulting in injury for each incident category, out of all total collisions resulting in injury from 2023 to 2026 in Berkeley, California. There appears to be a lesser percentage of possible injuries between vehicles and non-moving objects than with bikes or pedestrians. This could be due to a lesser severity of injuries occurring for this category, which is supported by the reduced percentage of minor and serious injuries compared to the other two categories. Interestingly, vehicle collisions with bikes and those with pedestrians have very similar proportions of injury types, as shown above. The reason may be due to how the category "Vehicle & Bikes" was defined. I included motorcycles, electric bikes, and bicycles. It's possible that by chance my inclusion criteria for my categories influenced the proportion similarity.
 
 ----------------- 
 
