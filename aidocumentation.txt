@@ -1,4 +1,4 @@
-Colin's AI Documentation:
+Colin Johnston's AI Documentation:
 
 Prompt #1: How do I sufficiently run a chi-square test with two variables and create a proportion table?
 
@@ -18,3 +18,44 @@ Prompt #2: Similar to using the Python command in a Makefile command, how can I 
 Output #2: 
 
 jupyter nbconvert --to notebook --execute --output-dir=/tmp
+
+---------------------
+
+Sun Yong Lee's AI Documentation:
+
+AI Tool: ChatGPT
+
+The following prompts and outputs are summarized.
+
+Prompt #1: How can I extract vehicle codes from text using regular expressions in R?
+
+Output #1:
+
+matches <- gregexpr("VC [0-9]+(?:\\.[0-9]+)?", x, perl = TRUE)
+regmatches(x, matches)[[1]]
+
+---------------------
+
+Prompt #2: How can I compare category frequencies between two datasets with different sample sizes?
+
+Output #2:
+
+Convert the frequency counts into proportions before comparing the distributions.
+
+stop_summary$Stop_Proportion <- stop_summary$Stop_Count / sum(stop_summary$Stop_Count)
+
+collision_summary$Collision_Proportion <- collision_summary$Collision_Count / sum(collision_summary$Collision_Count)
+
+---------------------
+
+Prompt #3: How can I execute my analysis notebook through a Makefile?
+
+Output #3:
+
+jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_violation_analysis.ipynb
+
+---------------------
+
+Additional AI Usage:
+
+ChatGPT was also used to assist with developing classification functions, debugging R code, troubleshooting GitHub authentication, and drafting and reviewing project documentation.

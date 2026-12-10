@@ -2,7 +2,7 @@
 
 **Title:** Berkeley PD Data Analysis 
 
-**Authors:** Colin Johnston, Sun Yong Lee, Chloe O'Meany-Lucas, ______
+**Authors:** Colin Johnston, Sun Yong Lee, Chloe O'Meany-Lucas, Kavin Jegathesan
 
 **Background:** 
 
@@ -20,8 +20,8 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 (3) How do traffic violations observed during police stops compare with the primary contributing factors of traffic collisions in the 2025 data?
 (4) How do the amount of collision injuries compare by month between the years 2023 and 2026?
 (5) What are the observable proportional differences between the type of injury and type of object involved in collisions from 2023 to 2026?
-(6)_____
-(7)_____
+(6) Is there a correlation between the race of a subject and level of force used against them? 
+(7) Is there a relationship between the age of a subject and the level of force used against them?
 
 -----------------------------
 # Data Sources 
@@ -34,7 +34,8 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 (2) Berkeley PD Collision Data (2011 - Current)
 -> Description: Contains information about traffic collisions, including the year of the collision and primary contributing factors. This data set is used to answer question 3 by comparing the primary contributing factors of traffic collisions with traffic violations observed during police stops in 2025. Additionally, this data set contains information on types of collision injuries, when they occurred, and objects involved. This information is used to answer questions 4 and 5.
 
-(3) _____
+(3) Berkeley PD Use of Force Data (2021 - Current) 
+-> Description: Contains information about the characteristics of incidents where use of force was used on individuals in Berkeley, including the reason for such action and the type of force used. This data set is used to answer questions 6 and 7. 
 
 -----------------------------
 # Setup
@@ -72,7 +73,22 @@ The analysis for this project is contained inside of scripts under the relevant 
 make all 
 ```
 
-to produce the relevant outputs inside of the output folder.
+This make command produces all of the relevant outputs inside of the 'output' folder.
+
+## Function Testing
+
+To verify that the traffic violation functions work as expected, run the following command from the root directory of the repository:
+
+```bash
+Rscript scripts/test_traffic_violation_functions.r
+```
+
+The tests verify vehicle code extraction, traffic violation classification, and primary collision factor classification. If all tests pass, the script prints "All tests passed".
+
+-----------------------------
+# License
+
+This project uses a 3-Clause BSD License. As reflected in other open and reproducible data science projects found on GitHub or other open repository sites, our team hopes to promote transparent and usable code for those viewing the project. As per the specifications in the 'LICENSE' file, we do ask that anyone reusing and publishing our code do give credit through using our listed names. 
 
 -----------------------------
 # Package Structure 
@@ -84,9 +100,11 @@ final-project-2-team-31/
 	├── 01_Stop_Data_Analysis_Real.ipynb
 	├── traffic_violation_analysis.ipynb
 	├── traffic_violation_functions.r
+	├── test_traffic_violation_functions.r
 	├── 02_Collision_Data_injury.ipynb
 	├── monthly_injury_by_year.R
-	├── _____________
+    ├── _____________
+    
 └── outputs/
 	├── 01_Berkeley_Violations.png
 	├── 02_NonBerkeley_Violations.png
@@ -108,3 +126,13 @@ final-project-2-team-31/
 ├── Makefile
 ├── instructions.md
 ```
+
+**Inputs**
+(1) All three csv files in the `data` folder are used for the `scripts` folder
+(2) traffic_violation_functions.r, monthly_injury_by_year.r, stop_residency_functions.r, and _____ are all inputs to respective analysis in the `scripts` folder 
+(3) The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
+(4) Output images in `outputs` are used for the `mainnarrative.ipynb`
+
+**Outputs**
+(1) All output images from results in the `scripts` notebooks are found in `outputs`
+(2) The analysis in `mainnarrative.ipynb` is the output of all notebooks and images in `scripts` and `outputs` 

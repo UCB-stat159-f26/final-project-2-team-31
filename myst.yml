@@ -8,12 +8,16 @@ project:
   # authors: []
   github: https://github.com/UCB-stat159-f26/final-project-2-team-31
   toc:
+    - file: firstpage.md
+      title: Project Overview
     - file: main/mainnarrative.md
       title: Main Narrative
     - file: scripts/01_Stop_Data_Analysis_Real.ipynb
       title: Stop Data Analysis
     - file: scripts/02_Collision_Data_injury.ipynb
-      title: "Collision Data Analysis: Injuries"
+      title: Collision Data Analysis - Injuries
+    - file: scripts/traffic_violation_analysis.ipynb 
+      title: Traffic Violation Analysis 
     - file: main/introduction.md
       title: Contribution Statement
 	 
@@ -21,12 +25,18 @@ project:
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   nav:
+    - title: Project Overview
+      url: /firstpage
     - title: Main Narrative
       url: /
     - title: Stop Data Analysis
       url: /stop-data-analysis-real
+    - title: Collision Data Analysis - Injuries
+      url: /collision-data-injury
+    - title: Traffic Violation Analysis 
+      url: /traffic-violation-analysis 
     - title: Contribution Statement
-      url: /contribution-statement
+      url: /introduction
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
