@@ -1,10 +1,10 @@
-#' @title Number of Collision Injuries Per Month By Year 
+#' @title Highest Number of Collision Injuries Per Month By Year 
 #' @name monthly_injury_by_year
 #' @description Displays a bar chart of the collisions per month given the year in Berkeley, California, from highest to lowest
-#' @param year an date-time variable of the year in YYYY format; range of values are 2011-2026, however only 2023-2026 contain data on collision injuries
+#' @param year a date-time variable of the year in YYYY format; range of values are 2011-2026, however only 2023-2026 contain data on collision injuries
 #' @return a horizontal bar chart arranged from highest to lowest number of injuries per month per year in Berkeley, California
 #' @examples
-#'
+#' monthly_injury_by_year(2023)
 
 library(ggplot2)
 library(tidyverse)
