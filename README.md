@@ -23,6 +23,9 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 (6) Is there a correlation between the race of a subject and level of force used against them? 
 (7) Is there a relationship between the age of a subject and the level of force used against them?
 
+**Binder**
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-31/HEAD)
+
 -----------------------------
 # Data Sources 
 
