@@ -74,6 +74,16 @@ make all
 
 This make command produces all of the relevant outputs inside of the 'output' folder.
 
+## Function Testing
+
+To verify that the traffic violation functions work as expected, run the following command from the root directory of the repository:
+
+```bash
+Rscript scripts/test_traffic_violation_functions.r
+```
+
+The tests verify vehicle code extraction, traffic violation classification, and primary collision factor classification. If all tests pass, the script prints "All tests passed".
+
 -----------------------------
 # License
 
@@ -89,9 +99,11 @@ final-project-2-team-31/
 	├── 01_Stop_Data_Analysis_Real.ipynb
 	├── traffic_violation_analysis.ipynb
 	├── traffic_violation_functions.r
+	├── test_traffic_violation_functions.r
 	├── 02_Collision_Data_injury.ipynb
 	├── monthly_injury_by_year.R
-	├── _____________
+    ├── _____________
+    
 └── outputs/
 	├── 01_Berkeley_Violations.png
 	├── 02_NonBerkeley_Violations.png
