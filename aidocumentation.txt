@@ -1,4 +1,4 @@
-Colin's AI Documentation:
+Colin Johnston's AI Documentation:
 
 Prompt #1: How do I sufficiently run a chi-square test with two variables and create a proportion table?
 
