@@ -14,6 +14,8 @@ project:
       title: Stop Data Analysis
     - file: scripts/02_Collision_Data_injury.ipynb
       title: Collision Data Analysis - Injuries
+    - file: scripts/traffic_violation_analysis.ipynb 
+      title: Traffic Violation Analysis 
     - file: main/introduction.md
       title: Contribution Statement
 	 
@@ -27,6 +29,8 @@ site:
       url: /stop-data-analysis-real
     - title: Collision Data Analysis - Injuries
       url: /collision-data-injury
+    - title: Traffic Violation Analysis 
+      url: /traffic-violation-analysis 
     - title: Contribution Statement
       url: /introduction
   # options:
