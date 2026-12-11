@@ -87,3 +87,25 @@ jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_viol
 Additional AI Usage:
 
 ChatGPT was also used to assist with developing classification functions, debugging R code, troubleshooting GitHub authentication, and drafting and reviewing project documentation.
+
+
+
+**Chloe O'Meany-Lucas' AI Documentation**
+
+AI Tool: ChatGPT-6
+------------------
+Prompt #1: expanding a data frame by adding the rows of another data frame to it
+
+Output #1: In R, you can use rbind() or bind_rows() to add the rows of one data frame to another.
+-------------------
+Prompt #2:does the options() function change display of every output in the entire notebook?
+
+Output #2: the settings apply globally to subsequent plot outputs throughout the notebook, not just the plot you're currently working with
+-------------------
+Prompt #3: how can you call functions from another R scripts
+
+Output #3: In R, you can call functions defined in another R script using the source() function.
+-------------------
+Prompt #4: are you able to facet grid four separate ggplots?
+
+Output #4: If you already have four separate ggplots, I recommend using patchwork or gridExtra.
