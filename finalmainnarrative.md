@@ -27,7 +27,7 @@ The data that was used in these analysis components was extracted from the [Berk
 - Berkeley PD Collision Data (2011 - Current)
 - Berkeley PD Use of Force Data (2021 - Current)
 
-All of the datasets are individually explored within each analysis notebook in `scripts`. From there, each analysis denotes individual adjustment, filtering, and variable mutation steps necessary to conduct analysis on specific questions. There are a couple of key assumptions made about the datasets that are valuable. For the Berkeley PD Stop Data, analysis about the residence type of individuals stopped assumes that there is a balanced enough split of individuals who are from the city of Berkeley and individuals not from the city of Berkeley. This assumption holds true after further explorations of the data. Similarly, this analysis assumes that there is a significant number of collisions and injuries in a given month of a year. To ensure that substantial analysis can occur with stop offenses and collision offenses, this analysis assumes that these violations are recorded in the same manner and in the same fashion for both routine stops and emergency collisions. **[INSERT USE OF FORCE ASSUMPTIONS]**
+All of the datasets are individually explored within each analysis notebook in `scripts`. From there, each analysis denotes individual adjustment, filtering, and variable mutation steps necessary to conduct analysis on specific questions. There are a couple of key assumptions made about the datasets that are valuable. For the Berkeley PD Stop Data, analysis about the residence type of individuals stopped assumes that there is a balanced enough split of individuals who are from the city of Berkeley and individuals not from the city of Berkeley. This assumption holds true after further explorations of the data. Similarly, this analysis assumes that there is a significant number of collisions and injuries in a given month of a year. Although traffic violations and primary collision factors are recorded differently in the two datasets, this analysis assumes that they can be meaningfully compared by classifying them into five common categories. Vehicle codes and collision records that could not be classified into these categories were excluded from the percentage calculations. **[INSERT USE OF FORCE ASSUMPTIONS]**
 
 # Findings 
 
@@ -64,7 +64,19 @@ Clearly, those stopped from Berkeley are seemingly arrested at a higher proporti
 
 
 ### Stop and Collision Offenses Exploration 
+This exploration assessed whether the types of traffic violations commonly cited during police stops are similar to the primary contributing factors of traffic collisions. Both the Stop Data and Collision Data were filtered to include only records from 2025, and the Stop Data was further restricted to vehicular stops. To allow for a consistent comparison, vehicle codes and collision factors were classified into five common categories: Speed, Traffic Sign / Signal, Failure to Yield, Turning / Lane / Movement, and DUI / Impaired Driving.
 
+Since the two datasets contain different numbers of observations, the frequencies were converted into percentages. The resulting distributions are shown in the plot below.
+
+![Traffic Violation Comparison](outputs/05_Traffic_Violation_Comparison.png)
+
+As can be seen from the plot above, traffic sign and signal violations account for approximately 62.8% of classified vehicle codes in the Stop Data but only 9.9% of classified collision records. This represents the largest difference between the two distributions. In contrast, speed-related violations account for only 2.7% of classified vehicle codes in the Stop Data but 21.5% of classified collision records. Similar differences can be observed for failure to yield and DUI-related violations.
+
+Turning, lane, and movement-related violations show the smallest difference between the two datasets, accounting for 25.6% of classified vehicle codes in the Stop Data and 29.7% of classified collision records.
+
+These findings demonstrate that the types of traffic violations most frequently cited during police stops do not necessarily correspond to the most common primary contributing factors of traffic collisions.
+
+Nonetheless, these results should be interpreted with caution. Approximately 56.2% of extracted vehicle codes and 7.7% of collision records could not be classified into the five selected categories and were therefore excluded from the percentage calculations. Furthermore, the two datasets do not contain a common identifier that allows individual stops to be linked to individual collisions. Therefore, this analysis identifies differences between the overall distributions rather than establishing a causal relationship between traffic enforcement and collision frequency.
 
 
 
@@ -72,3 +84,4 @@ Clearly, those stopped from Berkeley are seemingly arrested at a higher proporti
 
 There are some noticeable takeaways from the explorations conducted for these two key themes of exploration. Firstly, the data explorations with the Stop Data demonstrate a statistically significant difference in the type of stops for those from Berkeley and those not from Berkeley, which aligns with extensive criminology research regarding the geographical nature of where crimes occur relative to a perpetrator's "activity node". 
 
+Furthermore, the comparison between traffic violations recorded during police stops and primary contributing factors of collisions reveals considerable differences between the two distributions. While traffic sign and signal violations dominate the classified Stop Data, speed, failure to yield, and impaired driving account for substantially larger proportions of classified collision records. These findings highlight differences between recorded traffic enforcement activity and traffic safety outcomes. However, further research would be necessary to determine whether changes in traffic enforcement could influence collision frequency.
