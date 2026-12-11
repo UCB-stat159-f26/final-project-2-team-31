@@ -30,9 +30,10 @@ $(FORCEOUTPUTS) &: scripts/03_Force_Analysis.ipynb data/03_Use_of_Force.csv scri
 	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/03_Force_Analysis.ipynb
 
 test :
-	Rscript scripts/06_test_force_helpers.r
-	Rscript scripts/09_test_stop_residency_summary.r
-	Rscript scripts/11_test_traffic_violation_functions.r
+	cd scripts && Rscript 06_test_force_helpers.r
+	cd scripts && Rscript 09_test_stop_residency_summary.r
+	cd scripts && Rscript 11_test_traffic_violation_functions.r
+	cd scripts && Rscript 12_test_monthly_injury_by_year.r
 
 env:
 	conda env create -f environment.yml || conda env update -f environment.yml

@@ -8,3 +8,5 @@ d <- data.frame(Subject_Incident.Number = c(1,1,2,1,NA), Incident.Number = c(1,1
 s <- subject_records(d)
 stopifnot(nrow(s) == 3, all(is.na(s$race)), all(!s$single),
           identical(sort(s$peak), c(2L,3L)), sum(is.na(s$peak)) == 1)
+
+print("All tests passed")

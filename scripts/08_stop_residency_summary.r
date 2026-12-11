@@ -2,6 +2,7 @@
 #' @title stop_residency_summary function
 #' @param df the cleaned dataframe with all mutated columns of interest
 #' @return the summary dataframe table with percentages of outcomes 
+library(dplyr)
 stop_residency_summary <- function(df) {
 # Part 1: Take in cleaned dataframe and detect any vehicle violations, arrests, or use of force using the any() function
 stops <- df |>

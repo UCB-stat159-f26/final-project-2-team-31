@@ -1,6 +1,6 @@
 library(dplyr)
 
-source("07_monthly_injury_by_year.R")
+source("07_monthly_injury_by_year.r")
 
 plt = monthly_injury_by_year(2023)
 data_2023 = filter(read.csv("../data/02_Collision_Data.csv"), Year == 2023)
