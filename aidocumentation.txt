@@ -88,7 +88,7 @@ Additional AI Usage:
 
 ChatGPT was also used to assist with developing classification functions, debugging R code, troubleshooting GitHub authentication, and drafting and reviewing project documentation.
 
-
+---------------------
 
 **Chloe O'Meany-Lucas' AI Documentation**
 
