@@ -4,4 +4,22 @@
   <url>
     <loc>http://localhost:3000</loc>
   </url>
+  <url>
+    <loc>http://localhost:3000/finalmainnarrative</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/stop-data-analysis</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/collision-data-injury-analysis</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/force-analysis</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/traffic-collision-violation-analysis</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/contributionreflection</loc>
+  </url>
 </urlset>
