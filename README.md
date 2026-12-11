@@ -36,7 +36,7 @@ https://ucb-stat159-f26.github.io/final-project-2-team-31/
 
 1. Berkeley PD Stop Data (2024 - Current)
 
--> Description: Contains information about stops by Berkeley Police officers including the nature of stops, the outcome of stops, and characteristics about the individuals stopped. The time frame of this data set includes the beginning of 2024 up until the current day. This data set is used to help answer questions 1, 2, and 3. 
+-> Description: Contains information about stops by Berkeley Police officers including the nature of stops, the outcome of stops, and characteristics of the individuals stopped. The time frame of this data set includes the beginning of 2024 up until the current day. This data set is used to help answer questions 1, 2, and 3. 
 
 2. Berkeley PD Collision Data (2011 - Current)
 
@@ -74,7 +74,7 @@ source activate team31final
 Rscript -e 'IRkernel::installspec(name = "team31final", displayname = "R - Team 31")'
 ```
 -----------------------------
-# Conducting Analysis 
+# Conducting Analysis - Makefile Commands 
 
 The analysis for this project is contained inside of scripts under the relevant .ipynb notebooks. A user can either choose to run all of the cells in each of these notebooks manually, or run:
 
@@ -84,15 +84,11 @@ make all
 
 This make command produces all of the relevant outputs inside of the 'output' folder.
 
-## Function Testing
-
-To verify that the traffic violation functions work as expected, run the following command from the root directory of the repository:
-
-```bash
-Rscript scripts/test_traffic_violation_functions.r
+```{bash}
+make test
 ```
 
-The tests verify vehicle code extraction, traffic violation classification, and primary collision factor classification. If all tests pass, the script prints "All tests passed".
+This command runs all of the tests for the functions inside of `scripts`. If all tests pass, the command should run all the way through and produce "All tests passed" for each test. 
 
 -----------------------------
 # License
@@ -121,7 +117,7 @@ final-project-2-team-31/
 	├── 08_Force_Age.png
 	├── 09_Force_Race.png
 └── scripts/
-    ├── 12_test_monthly_injury_by_year.R
+    ├── 12_test_monthly_injury_by_year.r
 	├── 11_test_traffic_violation_functions.r
 	├── 10_traffic_violation_functions.r
 	├── 09_test_stop_residency_summary.r
@@ -147,7 +143,7 @@ final-project-2-team-31/
 
 **Inputs**
 1. All three csv files in the `data` folder are used for the `scripts` folder
-2. All .r files in `scripts` are all function inputs to respective analyses components in the `scripts` folder 
+2. All .r files in `scripts` are all function inputs to respective analysis components in the `scripts` folder 
 3. The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
 4. Output images in `outputs` are used for the `finalmainnarrative.md`
 

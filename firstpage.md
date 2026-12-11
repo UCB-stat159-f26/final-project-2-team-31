@@ -1,5 +1,8 @@
 # Overview 
 
+**Binder**
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-31/HEAD)
+
 This project analyzes key questions in Berkeley PD's publicly available data sets through statistical and quantitative analysis in R. Key methods that are used to answer such questions include data visualization plots, statistical tests for independence, regression analysis, and others. Multiple functions have also been created for ease of data analysis or production of key visualizations. Key questions related to stops made, collisions responded to, and use of force by Berkeley PD are proposed and answered in separate analysis notebooks. This is meant to explore the relationships between key variables in these datasets and their real-world implications for policing and public safety in Berkeley. 
 
 # Data Sets 
@@ -66,6 +69,12 @@ Rscript -e 'IRkernel::installspec(name = "team31", displayname = "R - Team 31")'
 The analysis for this project is contained inside of scripts under the relevant .ipynb notebooks. A user can either choose to run all of the cells in each of these notebooks manually, or run:
 
 make all 
+
+This will produce all of the outputs from the notebooks.
+
+make test
+
+This command runs all of the tests for the functions inside of `scripts`. If all tests pass, the command should run all the way through and produce "All tests passed" for each test. 
 
 # License
 This project contains a 3-Clause BSD license outlined in the LICENSE file.
