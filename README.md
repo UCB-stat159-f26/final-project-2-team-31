@@ -146,7 +146,7 @@ final-project-2-team-31/
 
 **Inputs**
 1. All three csv files in the `data` folder are used for the `scripts` folder
-2. All .r files in `scripts` are all function inputs to respective analyses in the `scripts` folder 
+2. All .r files in `scripts` are all function inputs to respective analyses components in the `scripts` folder 
 3. The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
 4. Output images in `outputs` are used for the `finalmainnarrative.md`
 
