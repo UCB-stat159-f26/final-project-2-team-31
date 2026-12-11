@@ -2,7 +2,7 @@
 
 - **Colin Johnston**: Created a template for the README.md, produced the environment.yml file, created LICENSE file, and created the 01_Stop_Data_Analysis_Real.ipynb script in scripts, which analyzes key variables related to stop outcomes for individuals from Berkeley and those not from Berkeley. This is supplemented with the function stop_residency_summary.r in scripts.
 - **Sun Yong Lee**: Conducted a comparative analysis of traffic violations recorded during police stops and primary collision factors in 2025. Developed three reusable R functions, created the traffic violation comparison visualization, integrated the analysis into the Makefile, and contributed to the README.md and mainnarrative.md files.
-- _________:
+- **Kavin** analyzed how peak recorded force level varied with subject race and age. This portion includes two R notebooks, the functions and tests used to group records by subject and incident, and the figures and build commands for reproducing the results.
 - _________:
 
 # Personal Reflections

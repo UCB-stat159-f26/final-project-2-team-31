@@ -2,6 +2,7 @@ name: team31final
 channels:
   - conda-forge
 dependencies:
+  - quarto
   - mystmd
   - r-irkernel
   - r-base=4.3
