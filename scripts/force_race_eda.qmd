@@ -5,6 +5,17 @@ format:
     theme: none
     embed-resources: true
 engine: knitr
+jupyter:
+  jupytext:
+    text_representation:
+      extension: .qmd
+      format_name: quarto
+      format_version: '1.0'
+      jupytext_version: 1.19.5
+  kernelspec:
+    display_name: IPython - wordcount
+    language: python
+    name: wordcount-env
 ---
 
 The Berkeley Police Department [Use of Force dataset](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/use-of-force) includes officer and action rows. We use the maximum numbered level linked to each identified subject within each incident. Rows without a subject ID cannot be assigned. Multiple subjects can share action records, so we repeat the comparison in incidents with exactly one known subject and no missing IDs.

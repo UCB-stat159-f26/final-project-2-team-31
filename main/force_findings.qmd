@@ -5,6 +5,17 @@ format:
     theme: none
     embed-resources: true
 engine: knitr
+jupyter:
+  jupytext:
+    text_representation:
+      extension: .qmd
+      format_name: quarto
+      format_version: '1.0'
+      jupytext_version: 1.19.5
+  kernelspec:
+    display_name: IPython - wordcount
+    language: python
+    name: wordcount-env
 ---
 
 Of 2,454 identified subject-incidents, 2,429 had usable race and 2,379 had usable age. Each contributes its highest linked force level.
