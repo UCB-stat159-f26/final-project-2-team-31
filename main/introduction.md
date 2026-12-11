@@ -1,7 +1,7 @@
 # Contribution Statement 
 
 - **Colin Johnston**: Created a template for the README.md, produced the environment.yml file, and created the 01_Stop_Data_Analysis_Real.ipynb script in scripts.
-- _________:
+- **Kavin** analyzed how peak recorded force level varied with subject race and age. This portion includes two R notebooks, the functions and tests used to group records by subject and incident, and the figures and build commands for reproducing the results.
 - _________:
 - _________:
 
