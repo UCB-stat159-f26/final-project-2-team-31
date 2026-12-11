@@ -57,7 +57,7 @@ git clone https://github.com/UCB-stat159-f26/final-project-2-team-31.git
 
 ```{bash}
 make env
-source activate team 31
+source activate team31final
 ```
 
 (3) **Employ the R Kernel**
@@ -65,7 +65,7 @@ source activate team 31
 -> Use the following commands in Bash to ensure that the proper kernel is running in the respective ipynb notebooks: 
 
 ```{bash}
-Rscript -e 'IRkernel::installspec(name = "team31", displayname = "R - Team 31")'
+Rscript -e 'IRkernel::installspec(name = "team31final", displayname = "R - Team 31")'
 ```
 -----------------------------
 # Conducting Analysis 
@@ -99,6 +99,11 @@ This project uses a 3-Clause BSD License. As reflected in other open and reprodu
 
 ```
 final-project-2-team-31/
+└── build/
+└── data/
+	├── 01_Stop_Data.csv
+	├── 02_Collision_Data.csv
+	├── 03_Use_of_Force.csv
 └── scripts/
 	├── 01_Stop_Data_Analysis_Real.ipynb
 	├── traffic_violation_analysis.ipynb
@@ -107,7 +112,6 @@ final-project-2-team-31/
 	├── 02_Collision_Data_injury.ipynb
 	├── monthly_injury_by_year.R
     ├── _____________
-    
 └── outputs/
 	├── 01_Berkeley_Violations.png
 	├── 02_NonBerkeley_Violations.png
@@ -119,23 +123,22 @@ final-project-2-team-31/
 	├── _____________
 	├── _____________
 	├── _____________
-└── data/
-	├── 01_Stop_Data.csv
-	├── 02_Collision_Data.csv
-	├── 03_Use_of_Force.csv
-└── _build/
-├── README.md
-├── myst.yml
+├── aidocumentation.txt
+├── environment.yml 
+├── finalmainnarrative.md
+├── firstpage.md
+├── LICENSE
 ├── Makefile
-├── instructions.md
+├── myst.yml
+├── README.md
 ```
 
 **Inputs**
 (1) All three csv files in the `data` folder are used for the `scripts` folder
 (2) traffic_violation_functions.r, monthly_injury_by_year.r, stop_residency_functions.r, and _____ are all inputs to respective analysis in the `scripts` folder 
 (3) The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
-(4) Output images in `outputs` are used for the `mainnarrative.ipynb`
+(4) Output images in `outputs` are used for the `finalmainnarrative.md`
 
 **Outputs**
 (1) All output images from results in the `scripts` notebooks are found in `outputs`
-(2) The analysis in `mainnarrative.ipynb` is the output of all notebooks and images in `scripts` and `outputs` 
+(2) The analysis in `finalmainnarrative.md` is the output of all notebooks and images in `scripts` and `outputs` 
