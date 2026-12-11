@@ -120,9 +120,8 @@ final-project-2-team-31/
 	├── 05_Traffic_Violation_Comparison.png
 	├── 06_Collision_Injury_Across_Time.png
 	├── 07_Collision_Injury_and_Objects.png
-	├── _____________
-	├── _____________
-	├── _____________
+	├── 08_Force_Age.png
+	├── 09_Force_Race.png
 ├── aidocumentation.txt
 ├── environment.yml 
 ├── finalmainnarrative.md
