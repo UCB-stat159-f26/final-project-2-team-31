@@ -28,8 +28,6 @@ $(COLLISIONINJURYOUTPUTS) &: scripts/02_Collision_Data_injury.ipynb data/02_Coll
 
 force: test
 	jupyter nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=ir --output-dir=/tmp scripts/force_analyses.ipynb
-	mv outputs/force_age.png outputs/08_Force_Age.png
-	mv outputs/force_race.png outputs/09_Force_Race.png
 
 test:
 	Rscript tests/test_force_helpers.R
