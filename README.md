@@ -26,6 +26,9 @@ The motivation for this is to dissect key components of Berkeley PD's open data 
 **Binder**
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-31/HEAD)
 
+**Website**
+https://ucb-stat159-f26.github.io/final-project-2-team-31/ 
+
 -----------------------------
 # Data Sources 
 
