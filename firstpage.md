@@ -31,6 +31,7 @@ This is the project website! It can be found at this link: https://ucb-stat159-f
 - `scripts` -> a directory with all analysis scripts
 - `aidocumentation.txt` -> a file containing all team members' AI prompts and outputs
 - `environment.yml` -> a file containing all necessary dependencies and packages used to create the 'team31' environment
+- `finalmainnarrative.md` -> a file containing the main narrative of the project and an overview of key results 
 - `firstpage.md` -> a file that contains all information used on the about page of the MyST website
 - `LICENSE` -> a file that contains all information related to the 3-Clause BSD License
 - `Makefile` -> a file that stores all necessary Makefile commands including 'env' and 'all'

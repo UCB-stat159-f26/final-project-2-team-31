@@ -1,4 +1,8 @@
 Colin Johnston's AI Documentation:
+Model: Claude 
+Type: Sonnet 5.5 Medium
+
+File: scripts/01_Stop_Data_Analysis_Real.ipynb
 
 Prompt #1: How do I sufficiently run a chi-square test with two variables and create a proportion table?
 
@@ -13,11 +17,35 @@ prop.table(tab, margin = 1)
 
 ---------------------
 
+File: scripts/01_Stop_Data_Analysis_Real.ipynb
+
 Prompt #2: Similar to using the Python command in a Makefile command, how can I ensure that my .ipynb notebooks run to create my outputs? 
 
 Output #2: 
 
 jupyter nbconvert --to notebook --execute --output-dir=/tmp
+
+
+---------------------
+
+File: stop_residency_summary.r
+
+Prompt #3: How do I use the two categories in FromBerkeley in the mutated dataframe to create a proportion  of several variables for both those form Berkeley and those not From Berkeley?
+
+Output #3: 
+
+result <- sapply(split(df, df$FromBerkeley), function(d) 
+
+---------------------
+
+File: stop_residency_summary.r
+
+Prompt #4: How do I apply a percentage sign to each of these numeric values in the table from the output of my function?
+
+Output #4: 
+
+result[] <- sprintf("%.1f%%", result)
+noquote(result)
 
 ---------------------
 

@@ -79,7 +79,6 @@ These findings demonstrate that the types of traffic violations most frequently 
 Nonetheless, these results should be interpreted with caution. Approximately 56.2% of extracted vehicle codes and 7.7% of collision records could not be classified into the five selected categories and were therefore excluded from the percentage calculations. Furthermore, the two datasets do not contain a common identifier that allows individual stops to be linked to individual collisions. Therefore, this analysis identifies differences between the overall distributions rather than establishing a causal relationship between traffic enforcement and collision frequency.
 
 
-
 # Conclusion 
 
 There are some noticeable takeaways from the explorations conducted for these two key themes of exploration. Firstly, the data explorations with the Stop Data demonstrate a statistically significant difference in the type of stops for those from Berkeley and those not from Berkeley, which aligns with extensive criminology research regarding the geographical nature of where crimes occur relative to a perpetrator's "activity node". 
