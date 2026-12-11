@@ -107,14 +107,6 @@ final-project-2-team-31/
 	├── 01_Stop_Data.csv
 	├── 02_Collision_Data.csv
 	├── 03_Use_of_Force.csv
-└── scripts/
-	├── 01_Stop_Data_Analysis_Real.ipynb
-	├── traffic_violation_analysis.ipynb
-	├── traffic_violation_functions.r
-	├── test_traffic_violation_functions.r
-	├── 02_Collision_Data_injury.ipynb
-	├── monthly_injury_by_year.R
-    ├── _____________
 └── outputs/
 	├── 01_Berkeley_Violations.png
 	├── 02_NonBerkeley_Violations.png
@@ -125,19 +117,33 @@ final-project-2-team-31/
 	├── 07_Collision_Injury_and_Objects.png
 	├── 08_Force_Age.png
 	├── 09_Force_Race.png
+└── scripts/
+	├── 11_test_traffic_violation_functions.r
+	├── 10_traffic_violation_functions.r
+	├── 09_test_stop_residency_summary.r
+	├── 08_stop_residency_summary.r
+	├── 07_monthly_injury_by_year.r
+	├── 06_test_force_helpers.r
+	├── 05_force_helpers.r
+	├── 04_Traffic_Collision_violation_Analysis.ipynb
+	├── 03_Force_Analysis.ipynb
+	├── 02_Collision_Data_Injury_Analysis.ipynb
+    ├── 01_Stop_Data_Analysis.ipynb
+├── .gitignore
+├── LICENSE
+├── Makefile
+├── README.md
 ├── aidocumentation.txt
 ├── environment.yml 
 ├── finalmainnarrative.md
 ├── firstpage.md
-├── LICENSE
-├── Makefile
+├── contributionreflection.md
 ├── myst.yml
-├── README.md
 ```
 
 **Inputs**
 1. All three csv files in the `data` folder are used for the `scripts` folder
-2. traffic_violation_functions.r, monthly_injury_by_year.r, stop_residency_functions.r, and _____ are all inputs to respective analysis in the `scripts` folder 
+2. All .r files in `scripts` are all function inputs to respective analyses in the `scripts` folder 
 3. The `Makefile` and `environment.yml` are used to set up the analysis in `scripts` notebooks 
 4. Output images in `outputs` are used for the `finalmainnarrative.md`
 

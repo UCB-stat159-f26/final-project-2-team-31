@@ -1,4 +1,4 @@
-source("scripts/force_helpers.R")
+source("05_force_helpers.r")
 stopifnot(identical(force_level(c("Level 2 ", "Not Appl")), c(2L, NA_integer_)),
           is.na(one_value(c(2, 3))), one_value(c(2, NA, 2)) == 2,
           cramers_v(diag(2)) == 1, cramers_v(matrix(3, 2, 2)) == 0)

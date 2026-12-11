@@ -10,27 +10,29 @@ COLLISIONINJURYOUTPUTS = outputs/06_Collision_Injury_Across_Time.png \
 
 FORCEOUTPUTS = outputs/08_Force_Age.png outputs/09_Force_Race.png
 
-.PHONY : all clean env force test
+.PHONY : all clean env test
 
-all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS) $(COLLISIONINJURYOUTPUTS) force
+all : $(STOPOUTPUTS) $(TRAFFICOUTPUTS) $(COLLISIONINJURYOUTPUTS) $(FORCEOUTPUTS)
 
-$(STOPOUTPUTS) &: scripts/01_Stop_Data_Analysis_Real.ipynb data/01_Stop_Data.csv
-	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/01_Stop_Data_Analysis_Real.ipynb
+$(STOPOUTPUTS) &: scripts/01_Stop_Data_Analysis.ipynb data/01_Stop_Data.csv scripts/08_stop_residency_summary.r
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/01_Stop_Data_Analysis.ipynb
 
-$(TRAFFICOUTPUTS) : scripts/traffic_violation_analysis.ipynb \
-                    scripts/traffic_violation_functions.r \
+$(TRAFFICOUTPUTS) &: scripts/04_Traffic_Collision_Violation_Analysis.ipynb \
+                    scripts/10_traffic_violation_functions.r \
                     data/01_Stop_Data.csv \
                     data/02_Collision_Data.csv
-	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/traffic_violation_analysis.ipynb
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/04_Traffic_Collision_Violation_Analysis.ipynb
 
-$(COLLISIONINJURYOUTPUTS) &: scripts/02_Collision_Data_injury.ipynb data/02_Collision_Data.csv scripts/monthly_injury_by_year.R
-	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/02_Collision_Data_injury.ipynb
+$(COLLISIONINJURYOUTPUTS) &: scripts/02_Collision_Data_Injury_Analysis.ipynb data/02_Collision_Data.csv scripts/07_monthly_injury_by_year.r
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/02_Collision_Data_Injury_Analysis.ipynb
 
-force: test
-	jupyter nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=ir --output-dir=/tmp scripts/force_analyses.ipynb
+$(FORCEOUTPUTS) &: scripts/03_Force_Analysis.ipynb data/03_Use_of_Force.csv scripts/05_force_helpers.r
+	jupyter nbconvert --to notebook --execute --output-dir=/tmp scripts/03_Force_Analysis.ipynb
 
-test:
-	Rscript tests/test_force_helpers.R
+test :
+	Rscript scripts/06_test_force_helpers.r
+	Rscript scripts/09_test_stop_residency_summary.r
+	Rscript scripts/11_test_traffic_violation_functions.r
 
 env:
 	conda env create -f environment.yml || conda env update -f environment.yml

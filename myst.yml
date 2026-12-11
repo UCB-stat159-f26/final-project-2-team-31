@@ -12,13 +12,15 @@ project:
       title: Project Overview
     - file: finalmainnarrative.md
       title: Main Narrative
-    - file: scripts/01_Stop_Data_Analysis_Real.ipynb
+    - file: scripts/01_Stop_Data_Analysis.ipynb
       title: Stop Data Analysis
-    - file: scripts/02_Collision_Data_injury.ipynb
+    - file: scripts/02_Collision_Data_Injury_Analysis.ipynb
       title: Collision Data Analysis - Injuries
-    - file: scripts/traffic_violation_analysis.ipynb 
+    - file: scripts/03_Force_Analysis.ipynb 
       title: Traffic Violation Analysis 
-    - file: main/introduction.md
+    - file: scripts/04_Traffic_Collision_Violation_Analysis.ipynb
+      title: Traffic and Collision Violation Analysis
+    - file: contributionreflection.md
       title: Contribution Statement
   # To autogenerate a Table of Contents, run "myst init --write-toc"
 site:
