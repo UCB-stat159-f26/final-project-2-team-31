@@ -10,7 +10,7 @@ project:
   toc:
     - file: firstpage.md
       title: Project Overview
-    - file: main/mainnarrative.md
+    - file: finalmainnarrative.md
       title: Main Narrative
     - file: scripts/01_Stop_Data_Analysis_Real.ipynb
       title: Stop Data Analysis
@@ -20,23 +20,9 @@ project:
       title: Traffic Violation Analysis 
     - file: main/introduction.md
       title: Contribution Statement
-	 
   # To autogenerate a Table of Contents, run "myst init --write-toc"
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
-  nav:
-    - title: Project Overview
-      url: /
-    - title: Main Narrative
-      url: /mainnarrative
-    - title: Stop Data Analysis
-      url: /01-stop-data-analysis-real
-    - title: Collision Data Analysis - Injuries
-      url: /02-collision-data-injury
-    - title: Traffic Violation Analysis 
-      url: /traffic-violation-analysis 
-    - title: Contribution Statement
-      url: /introduction
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
