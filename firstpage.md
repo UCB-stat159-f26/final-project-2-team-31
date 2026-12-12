@@ -33,7 +33,6 @@ This is the project website! It can be found at this link: https://ucb-stat159-f
 
 - `_build` -> a directory that stores all necessary files to construct the MyST website
 - `data` -> a directory with all three data CSV files used for analysis
-- `main` -> a directory with the main narrative file
 - `outputs` -> a directory with all outputs produced from 'scripts' displayed in the main narrative
 - `scripts` -> a directory with all analysis scripts
 - `aidocumentation.txt` -> a file containing all team members' AI prompts and outputs
