@@ -73,6 +73,9 @@ source activate team31final
 ```{bash}
 Rscript -e 'IRkernel::installspec(name = "team31final", displayname = "R - Team 31")'
 ```
+
+**Note: If this kernel does not work or is overloaded for whatever reason, please select the base r kernel. Necessary packages are loaded into the ipynb files**
+
 -----------------------------
 # Conducting Analysis - Makefile Commands 
 

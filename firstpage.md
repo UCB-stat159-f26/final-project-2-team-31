@@ -63,6 +63,7 @@ source activate team 31
 
 Rscript -e 'IRkernel::installspec(name = "team31", displayname = "R - Team 31")'
 
+**Note: If this kernel does not work or is overloaded for whatever reason, please select the base r kernel. Necessary packages are loaded into the ipynb files**
 
 # Other Make Commands 
 
