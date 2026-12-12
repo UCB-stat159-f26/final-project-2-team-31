@@ -1,5 +1,9 @@
 # Overview 
 
+**Title:** Berkeley PD Data Analysis 
+
+**Authors:** Colin Johnston, Sun Yong Lee, Chloe O'Meany-Lucas, Kavin Jegathesan
+
 **Binder**
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-31/HEAD)
 
