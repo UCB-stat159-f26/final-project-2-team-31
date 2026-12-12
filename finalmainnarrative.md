@@ -27,7 +27,9 @@ The data that was used in these analysis components was extracted from the [Berk
 - Berkeley PD Collision Data (2011 - Current)
 - Berkeley PD Use of Force Data (2021 - Current)
 
-All of the datasets are individually explored within each analysis notebook in `scripts`. From there, each analysis denotes individual adjustment, filtering, and variable mutation steps necessary to conduct analysis on specific questions. There are a couple of key assumptions made about the datasets that are valuable. For the Berkeley PD Stop Data, analysis about the residence type of individuals stopped assumes that there is a balanced enough split of individuals who are from the city of Berkeley and individuals not from the city of Berkeley. This assumption holds true after further explorations of the data. Similarly, this analysis assumes that there is a significant number of collisions and injuries in a given month of a year. Although traffic violations and primary collision factors are recorded differently in the two datasets, this analysis assumes that they can be meaningfully compared by classifying them into five common categories. Vehicle codes and collision records that could not be classified into these categories were excluded from the percentage calculations. **[INSERT USE OF FORCE ASSUMPTIONS]**
+All of the datasets are individually explored within each analysis notebook in `scripts`. From there, each analysis denotes individual adjustment, filtering, and variable mutation steps necessary to conduct analysis on specific questions. There are a couple of key assumptions made about the datasets that are valuable. For the Berkeley PD Stop Data, analysis about the residence type of individuals stopped assumes that there is a balanced enough split of individuals who are from the city of Berkeley and individuals not from the city of Berkeley. This assumption holds true after further explorations of the data. Similarly, this analysis assumes that there is a significant number of collisions and injuries in a given month of a year. Although traffic violations and primary collision factors are recorded differently in the two datasets, this analysis assumes that they can be meaningfully compared by classifying them into five common categories. Vehicle codes and collision records that could not be classified into these categories were excluded from the percentage calculations.
+
+Use of force incidents could lead to many rows in case there were more than one officers or more than one actions. For the purpose of our analysis, we divided all these rows into pairs of incidents and subjects. We then used the maximum number of force level (1 to 4) associated with each of these subjects in the particular incident. Out of the total 9,936 rows, 49 did not have any information about the particular subject. Out of these, 2,454 incident-subject pairs existed. For the analysis of comparison, both the numbered force level and the recorded information on the characteristic were necessary.
 
 # Findings 
 
@@ -55,7 +57,15 @@ Clearly, those stopped from Berkeley are seemingly arrested at a higher proporti
 
 ### Use of Force Exploration 
 
+The stop analysis compared outcomes by residence. Here we ask how the highest recorded force level varied by age and race among people involved in reported use-of-force incidents. Each bar shows the percentage of subject-incident pairs within that group at each peak level.
 
+![Distribution of peak recorded force levels within each age group](outputs/08_Force_Age.png)
+
+The 18–24 age group stands out. Level 2 was the most common peak for this group (134 of 223 cases, or 60.1%), while Level 1 was the most common peak in every other age group. Across individual ages, there was little tendency for peak force to rise or fall with age (Spearman’s ρ = −0.046). Restricting the comparison to single-subject incidents brought the correlation even closer to zero (ρ = −0.014).
+
+![Distribution of peak recorded force levels within each recorded race category](outputs/09_Force_Race.png)
+
+The two largest recorded race groups differed most at Level 2, which accounted for 40.6% of Black subject-incident pairs and 31.2% of White subject-incident pairs. At Level 3 the order reversed (10.0% and 14.7%, respectively). Across all race categories and levels, the association was weak (Cramér’s V = 0.088) and was similar in single-subject incidents. Group size matters when reading the figure. For example, the 40% at Level 3 in the Native American category represents two of just five cases.
 
 ## Collision Outcomes 
 
@@ -88,5 +98,7 @@ Nonetheless, these results should be interpreted with caution. Approximately 56.
 # Conclusion 
 
 There are some noticeable takeaways from the explorations conducted for these two key themes of exploration. Firstly, the data explorations with the Stop Data demonstrate a statistically significant difference in the type of stops for those from Berkeley and those not from Berkeley, which aligns with extensive criminology research regarding the geographical nature of where crimes occur relative to a perpetrator's "activity node". The Collision Data showed a high number of injuries later in the year for the fall months from 2023 to 2026, and it would be interesting to explore the contributing factors for this in the future. One suggestion would be exploring the types of collisions that occur (relative to the involved objects) during those months every year. Furthering the relationship between type of injuries and type of collision objects, collisions between 4-wheel vehicles and **motorcycles, bicycles, and electric bikes** and collisions between 4-wheel vehicles and **pedestrians** showed similar proportions of injury types. This similarity is interesting and could be explored from an alternative angle of _amount of injury_ instead of _amount that resulted in injury_.
+
+For the report’s question about who experiences police action, the use-of-force records show that peak level had little overall association with recorded age or race, even though Level 2 was especially common among 18–24-year-olds. These findings describe encounters in which force was recorded. Estimating how often people in each group experienced force during a police contact would also require counts of contacts in which no force was recorded.
 
 Furthermore, the comparison between traffic violations recorded during police stops and primary contributing factors of collisions reveals considerable differences between the two distributions. While traffic sign and signal violations dominate the classified Stop Data, speed, failure to yield, and impaired driving account for substantially larger proportions of classified collision records. These findings highlight differences between recorded traffic enforcement activity and traffic safety outcomes. However, further research would be necessary to determine whether changes in traffic enforcement could influence collision frequency.
